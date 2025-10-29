@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⌨️ Typing Speed Test</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <div class="difficulty">
+      <label for="difficulty">Select Difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy (45s)</option>
+        <option value="medium" selected>Medium (60s)</option>
+        <option value="hard">Hard (90s)</option>
+      </select>
+    </div>
+
+    <div class="timer">
+      ⏱ Time Left: <span id="time">60</span>s
+    </div>
+
+    <p class="quote" id="quote">Click “Start Test” to begin...</p>
+
+    <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+
+    <div class="controls">
+      <button id="startBtn">▶ Start</button>
+      <button id="resetBtn" class="reset">🔄 Reset</button>
+    </div>
+
+    <div class="result">
+      <p><strong>⚡ WPM:</strong> <span id="wpm">0</span></p>
+      <p><strong>🎯 Accuracy:</strong> <span id="accuracy">0</span>%</p>
+      <p><strong>🏆 Best WPM:</strong> <span id="bestWPM">0</span></p>
+    </div>
+  </div>
+
+  <!-- Popup Summary -->
+  <div id="summary" class="summary hidden">
+    <div class="summary-box">
+      <h2>✅ Test Complete!</h2>
+      <p><strong>Level:</strong> <span id="sumLevel"></span></p>
+      <p><strong>WPM:</strong> <span id="sumWPM"></span></p>
+      <p><strong>Accuracy:</strong> <span id="sumAcc"></span>%</p>
+      <button id="closeSummary">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
